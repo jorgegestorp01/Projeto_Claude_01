@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /Users/jorgeluizdospassosmirandanascimento/Documents/Projeto_Claude_01 && git diff --quiet HEAD 2>/dev/null && git diff --staged --quiet 2>/dev/null || (git add -A && git commit -m \"Auto-update: $(date '+%Y-%m-%d %H:%M')\" && git push) 2>/dev/null || true",
+            "statusMessage": "Sincronizando com GitHub..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -17,3 +17,9 @@ Two-file Streamlit dashboard visualizing WhatsApp Business API adoption among Br
 - **`app.py`** — consumes those DataFrames and renders four Plotly charts (area, horizontal bar, donut pie, grouped bar) plus three KPI cards. All styling is injected via a single `st.markdown` CSS block at the top.
 
 When adding new charts or KPI metrics, add the data constants to `data.py` and expose them via a new factory function; `app.py` should only handle layout and rendering.
+
+## GitHub
+
+Repository: https://github.com/jorgegestorp01/Projeto_Claude_01
+
+All changes are automatically committed and pushed after each file edit.
